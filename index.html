@@ -20,7 +20,7 @@ a{color:inherit;text-decoration:none}
 /* header */
 header{position:fixed;top:0;left:0;right:0;height:var(--h);z-index:40;display:flex;align-items:center;justify-content:space-between;padding:0 44px;
   background:var(--bg);border-bottom:1px solid var(--hair)}
-.wm{font-size:19px;font-weight:700;letter-spacing:-.035em}
+.wm{font-size:15px;font-weight:700;letter-spacing:.1em;line-height:1}
 .wm i{color:var(--acc);font-style:normal}
 .pill{display:flex;align-items:center;gap:4px;border:1px solid var(--hair);border-radius:999px;padding:5px;background:rgba(21,18,16,.035)}
 .pill button{font:inherit;font-size:12.5px;color:var(--dim);padding:7px 15px;border:0;border-radius:999px;background:none;cursor:pointer;transition:color .2s}
@@ -152,7 +152,7 @@ h2 em{font-style:normal;color:var(--acc)}
 </style></head><body>
 <div class="grain"></div><div class="vig"></div>
 <header>
-  <a class="wm" href="#" id="homeLink">Mohamed Adel</a>
+  <a class="wm" href="#" id="homeLink" aria-label="Mohamed Adel, home">MA<i>.</i></a>
   <nav class="pill" id="nav" aria-label="Panels"></nav>
   <a class="cta" id="cta">Let's talk <span>&#8599;</span></a>
 </header>
