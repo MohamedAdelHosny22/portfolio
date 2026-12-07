@@ -129,13 +129,15 @@ h2 em{font-style:normal;color:var(--acc)}
   .stage{margin-bottom:8px}
   .micro{display:none}
   .cards{grid-template-columns:1fr;grid-template-rows:none;gap:10px;overflow-y:auto}
-  .card{flex-direction:row;align-items:center;gap:14px;padding:12px}
+  .cards{display:flex;flex-direction:column;overflow-y:auto}
+  .card{display:block;padding:14px;flex:0 0 auto}
   .card .top{display:none}
-  .card .motif{width:52px;height:52px;flex:0 0 52px;border-bottom:0;border-right:1px solid var(--hair);padding:0 12px 0 0}
-  .card .motif svg{max-height:44px}
-  .card .body{display:flex;flex-direction:column;gap:5px;min-width:0}
-  .card .tl{font-size:11.5px}
-  .cta-card .cta-b{margin:0}
+  .card .motif{display:none}
+  .card .body{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .card .nm b{font-size:15.5px}
+  .card .tl{font-size:11.5px;min-height:0}
+  .cta-card .motif{display:flex;width:auto;height:auto;border:0;font-size:30px;padding:0;margin-bottom:8px}
+  .cta-card .cta-b{padding-bottom:0}
   .about{grid-template-columns:1fr;gap:26px}
   .about p{font-size:clamp(17px,4.6vw,22px);max-width:none}
   .rail{display:none}
