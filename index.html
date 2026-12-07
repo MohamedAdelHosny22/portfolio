@@ -73,6 +73,7 @@ h2 em{font-style:normal;color:var(--acc)}
 .card .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
 .card .shot.locked{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,rgba(21,18,16,.05) 0 8px,transparent 8px 16px);border:1px dashed var(--hair)}
 .card .shot.locked span{font-family:Plex,monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);text-align:center;line-height:1.7;padding:0 12px}
+.card .shot.locked .sht{display:none}
 .card .nm{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .card .nm b{font-size:14px;font-weight:600;letter-spacing:-.01em}
 .card .nm i{font-style:normal;font-family:Plex,monospace;font-size:9px;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
@@ -122,12 +123,14 @@ h2 em{font-style:normal;color:var(--acc)}
   .cards{grid-template-columns:1fr;grid-template-rows:none;gap:10px;overflow-y:auto}
   .card{flex-direction:row;align-items:center;gap:14px;padding:12px}
   .card .shot{width:86px;height:110px;flex:0 0 86px}
+  .card .shot.locked .lng{display:none}
+  .card .shot.locked .sht{display:block;font-size:8.5px;letter-spacing:.1em;line-height:1.6;padding:0 6px}
   .card .body{display:flex;flex-direction:column;gap:6px;min-width:0}
   .card .tl{font-size:11.5px}
   .about{grid-template-columns:1fr;gap:26px}
   .about p{font-size:clamp(17px,4.6vw,22px);max-width:none}
   .rail{display:none}
-  .counter{left:20px;bottom:18px}
+  .counter{left:20px;right:auto;bottom:18px;text-align:left}
   .arrows{right:14px;bottom:16px}
   .contact .mail{font-size:clamp(14px,4.4vw,20px);gap:8px;letter-spacing:-.03em}
 }
@@ -215,7 +218,7 @@ $('#cards').innerHTML = projects.map(p => {
   const name = p.namePublic === false ? (p.alias || 'Client work') : p.name;
   const shot = (p.media === 'cleared' && p.screen)
     ? `<div class="shot"><img src="${esc(p.screen)}" alt="${esc(name)} screen" loading="lazy"></div>`
-    : `<div class="shot locked"><span>Screens on review<br>not cleared to publish</span></div>`;
+    : `<div class="shot locked"><span class="lng">Screens on review<br>not cleared to publish</span><span class="sht">On review</span></div>`;
   const tag = p.kind === 'case-study' ? 'Case study' : 'Repository';
   const href = (p.links && (p.links.repo || p.links.demo)) || '';
   const inner = `${shot}<div class="body"><div class="nm"><b>${esc(name)}</b><i>${tag}</i></div>
