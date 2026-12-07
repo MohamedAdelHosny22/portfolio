@@ -15,22 +15,27 @@ the numbered rail on the right, or a swipe on a phone.
 - **Change your CV**: replace `assets/cv/Mohamed-Adel-CV.pdf`, keep the filename.
 - **Change the hero device screen**: replace `assets/device.png` (see below).
 
-## Publishing a project's screenshots
+## Project cards
 
-Each project has two switches:
+Each card in the Work grid is drawn, not photographed: a hairline schematic of
+the app (one per project `id`, kept in `index.html`), the project name, the
+one-line description and its stack tags. Nothing is cropped, so a project with
+no artwork still looks finished.
+
+Two switches still gate what is public:
 
 - `namePublic: false` shows `alias` instead of the real name.
-- `media: "review"` hides the screenshot and shows a "screens on review" tile.
-- `media: "cleared"` shows the screenshot named in `screen`.
+- `kind: "case-study"` labels the tile as client work.
 
-Nothing else in the site can leak a name or a screenshot that is not cleared.
+The `screen` field is kept for later; the grid does not read it today.
 
 ## The hero device
 
 `assets/device.png` is the iPhone 17 Pro Max with a screen already composited
-into its frame. To change what it shows, replace the file with the same
-proportions (910 x 1886, screen area 842 x 1828 at x 34, y 29, corner radius 139).
-Keep the frame and put the new screenshot in the screen rectangle.
+into its frame. The screen artwork is `assets/screens/skycast.png`, drawn at the
+device's native 1320 x 2868. To change what the phone shows, replace the file
+with the same proportions (910 x 1886, screen area 842 x 1828 at x 34, y 29,
+corner radius 139) and keep the frame.
 
 ## Deploy
 

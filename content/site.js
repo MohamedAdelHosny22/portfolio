@@ -20,7 +20,7 @@
    description two sentences at most
    stack       words shown as tags
    links       repo / demo / store, leave "" to hide that link
-   screen      screenshot file in assets/screens/, or "" for none
+   screen      not read yet: the Work tiles are drawn, so no screenshot is shown
    screenZoom  optional: crop in on the screenshot (1.5 = show the top 2/3)
    media       "cleared"  = you may show it publicly
                "review"   = you sent it, not yet confirmed public (shows a placeholder)
