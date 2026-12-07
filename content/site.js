@@ -34,7 +34,7 @@ const site = {
   profile: {
     name: "Mohamed Adel",
     role: "Flutter developer",
-    location: "Banhā, Egypt",
+    location: "Cairo, Egypt",
     email: "mohamedadelhosny220@gmail.com",
     phone: "+20 120 468 4880",
     github: "https://github.com/MohamedAdelHosny22",

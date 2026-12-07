@@ -159,7 +159,7 @@ h2 em{font-style:normal;color:var(--acc)}
       </div>
     </div>
     <div class="micro mono"><div class="l"><span class="lbl">Elsewhere</span><a id="mGh" target="_blank" rel="noopener">GitHub &#8599;</a><a id="mMail">Email &#8599;</a></div>
-      <div class="sc">Scroll to explore <i></i></div><div class="right">Independent &middot; Based in Egypt</div></div>
+      <div class="sc">Scroll to explore <i></i></div><div class="right" id="loc"></div></div>
   </section>
   <section class="panel" data-name="Work">
     <div class="wrap">
@@ -228,6 +228,7 @@ $('#cards').innerHTML = projects.map(p => {
 }).join('');
 
 /* contact */
+$('#loc').innerHTML = 'Independent &middot; Based in ' + esc(profile.location);
 $('#mGh').href = profile.github;
 $('#mMail').href = 'mailto:' + profile.email;
 $('#mail').innerHTML = `${esc(profile.email)} <span>&#8599;</span>`;
