@@ -1,45 +1,44 @@
-# Portfolio site
+# Mohamed Adel — portfolio site
 
-One page, one content file, no build step. Everything you see on the site is read from
-`content/site.js`.
+One page, four full-screen panels: Home, Work, About, Contact.
+Move between them with the arrow keys, the wheel, the up/down buttons bottom-right,
+the numbered rail on the right, or a swipe on a phone.
 
-## Change your CV
+## The only file you edit
 
-Replace `assets/cv/Mohamed-Adel-CV.pdf` with the new PDF, keeping the same filename.
-Every link to the CV on the site updates on its own.
+`content/site.js`
 
-## Add a project
+- **Add a project**: copy a block in `projects`, paste it, change the fields.
+  The grid re-flows on its own.
+- **Remove a project**: delete its block. Nothing else breaks.
+- **Change a number**: edit `stats`. It updates everywhere it appears.
+- **Change your CV**: replace `assets/cv/Mohamed-Adel-CV.pdf`, keep the filename.
+- **Change the hero device screen**: replace `assets/device.png` (see below).
 
-1. On github.com, open `content/site.js`, copy one block from the `projects` list and paste it above the last one.
-2. Change the name, the one-line description, the stack words and the links, and upload the phone screenshot into `assets/screens/` (write its filename in `screen`).
-3. Click **Commit changes**. The site rebuilds and goes live in about a minute.
+## Publishing a project's screenshots
 
-## Remove a project
+Each project has two switches:
 
-Delete its block in `content/site.js`. The list re-flows on its own.
+- `namePublic: false` shows `alias` instead of the real name.
+- `media: "review"` hides the screenshot and shows a "screens on review" tile.
+- `media: "cleared"` shows the screenshot named in `screen`.
 
-## Permission flag
+Nothing else in the site can leak a name or a screenshot that is not cleared.
 
-Every project has `media`:
+## The hero device
 
-- `cleared` shows the screenshot.
-- `review` shows a placeholder instead, for work you are allowed to do but not yet allowed to show.
-- `mock` is for an invented screen.
+`assets/device.png` is the iPhone 17 Pro Max with a screen already composited
+into its frame. To change what it shows, replace the file with the same
+proportions (910 x 1886, screen area 842 x 1828 at x 34, y 29, corner radius 139).
+Keep the frame and put the new screenshot in the screen rectangle.
 
-Change it to `cleared` only when you have permission to publish that work and that name.
+## Deploy
 
-## How it deploys
+Push to `main`. `.github/workflows/deploy.yml` builds and publishes to GitHub
+Pages. There is no local build step: the site is plain HTML, CSS and one JS
+module.
 
-`.github/workflows/deploy.yml` publishes the site to GitHub Pages on every push to `main`.
-Turn it on once: repository Settings → Pages → Source: GitHub Actions.
+## Numbers on the site
 
-## Files
-
-```
-index.html            page skeleton, no content in it
-assets/css/site.css   all styling
-assets/js/app.js      draws the page from the content file
-content/site.js       YOUR CONTENT: details, numbers, projects
-assets/screens/       phone screenshots
-assets/cv/            your CV as one PDF
-```
+Two years production, 20 public repos, 40% fewer requests. They live in
+`content/site.js` and nowhere else.

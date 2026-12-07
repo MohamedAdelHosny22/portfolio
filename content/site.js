@@ -21,6 +21,7 @@
    stack       words shown as tags
    links       repo / demo / store, leave "" to hide that link
    screen      screenshot file in assets/screens/, or "" for none
+   screenZoom  optional: crop in on the screenshot (1.5 = show the top 2/3)
    media       "cleared"  = you may show it publicly
                "review"   = you sent it, not yet confirmed public (shows a placeholder)
                "mock"     = invented screen, safe to publish
@@ -39,14 +40,15 @@ const site = {
     github: "https://github.com/MohamedAdelHosny22",
     cv: "assets/cv/Mohamed-Adel-CV.pdf",
 
-    // Colour direction: "graphite", "forest" or "sand".
-    theme: "graphite",
+    // Palette. "paper" is the current one: bone paper, ink, oxblood.
+    // The hex values themselves are in the PALETTES map in index.html.
+    theme: "paper",
 
     // The project shown in the big phone at the top of the page.
     heroProject: "skycast",
 
-    kicker: "Flutter developer · Banhā, Egypt",
-    headline: ["Drawn,", "then built."],
+    kicker: "Independent · Flutter, end to end",
+    headline: ["The app", "and the ", "system"],
     intro:
       "Two years of production apps, built end to end by one developer: the interface, the state, the Firebase side.",
     about:
@@ -63,6 +65,7 @@ const site = {
   projects: [
     {
       id: "news-hub",
+      statusTone: "dark",
       name: "NewsCloud",
       tagline: "Headlines in six categories, built on a feature-first structure.",
       description:
@@ -70,11 +73,14 @@ const site = {
       stack: ["Flutter", "Dio", "REST"],
       links: { repo: "https://github.com/MohamedAdelHosny22/Flutter-News-Hub" },
       screen: "assets/screens/news.png",
+      screenZoom: 1.5,
+      screenAlign: "top",
       media: "cleared",
       kind: "repo"
     },
     {
       id: "notes",
+      statusTone: "light",
       name: "Notes",
       tagline: "List, search and edit, with state handled properly.",
       description:
@@ -87,18 +93,20 @@ const site = {
     },
     {
       id: "skycast",
+      statusTone: "light",
       name: "SkyCast",
       tagline: "Current conditions and a short forecast for one city.",
       description:
         "A weather app on a live REST feed, with BLoC state and a screen that stays readable when the request fails.",
       stack: ["Flutter", "BLoC", "REST"],
       links: { repo: "https://github.com/MohamedAdelHosny22/skycast-weather-app" },
-      screen: "assets/screens/weather.png",
+      screen: "assets/screens/skycast.png",
       media: "cleared",
       kind: "repo"
     },
     {
       id: "scholar-chat",
+      statusTone: "dark",
       name: "Scholar Chat",
       tagline: "Real-time messaging on Firebase.",
       description:
@@ -111,6 +119,7 @@ const site = {
     },
     {
       id: "store",
+      statusTone: "dark",
       name: "TrendStore",
       tagline: "Product feed, detail and update flows.",
       description:
