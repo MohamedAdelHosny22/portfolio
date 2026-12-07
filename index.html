@@ -75,9 +75,67 @@ h2 em{font-style:normal;color:var(--acc)}
 .card .top{display:flex;align-items:center;justify-content:space-between;font-family:Plex,monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
 .card .top .ix{color:var(--dim)}
 .card .top .kd{color:var(--acc)}
-.card .motif{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;color:rgba(122,42,34,.82);border-bottom:1px solid var(--hair);padding:2px 0 12px}
-.card .motif svg{width:100%;height:100%;max-height:96px;display:block}
-.card .body{display:flex;flex-direction:column;gap:5px;min-width:0}
+.card .fan{flex:1;min-height:96px;max-height:210px;display:flex;align-items:flex-end;justify-content:center;padding:6px 0 26px;margin-bottom:2px;border-bottom:1px solid var(--hair);position:relative}
+.fan .ph{height:100%;aspect-ratio:910/1886;flex:0 0 auto;background:#17140F;border-radius:19%/9.2%;box-shadow:0 1px 4px rgba(21,18,16,.18);position:relative}
+.fan .ph.l{margin-right:-4%;transform:rotate(-15deg);transform-origin:100% 100%;z-index:1}
+.fan .ph.m{z-index:3;margin:0 -2%}
+.fan .ph.r{margin-left:-4%;transform:rotate(15deg);transform-origin:0 100%;z-index:2}
+.fan .ph.ghost{background:transparent;box-shadow:none;border:1px solid var(--hair)}
+.fan .ph.ghost .ghost-scr{background:transparent;border:1px dashed var(--hair);display:flex;align-items:center;justify-content:center;color:var(--acc)}
+.fan .ph.ghost .ghost-scr svg{width:38%;height:auto;opacity:.5}
+.scr .emp{display:flex;flex-direction:column;align-items:center;gap:3cqw;padding:11cqw 5cqw 0}
+.scr .emp span{width:21cqw;height:21cqw;border-radius:50%;border:1.4cqw solid color-mix(in srgb,var(--sacc) 42%,transparent)}
+.scr .emp b{font-size:4cqw;font-weight:600}
+.scr .emp i{width:58%;height:2.2cqw;border-radius:1cqw;background:currentColor;opacity:.16}
+.scr .emp .btn{width:100%;margin:3cqw 0 0}
+.fan .scr{position:absolute;left:3.74%;right:3.74%;top:1.54%;bottom:1.54%;border-radius:16.5%/7.6%;overflow:hidden;container-type:size;
+  background:var(--sbg);color:var(--sink);font-family:Inter,system-ui,-apple-system,sans-serif}
+.scr::after{content:"";position:absolute;left:50%;bottom:2.2cqw;transform:translateX(-50%);width:32cqw;height:1.3cqw;border-radius:1cqw;background:currentColor;opacity:.3}
+.scr .sbar{display:flex;align-items:center;justify-content:space-between;padding:4cqw 5cqw 0;font-size:3.4cqw;font-weight:600;opacity:.9}
+.scr .isl{position:absolute;left:50%;top:2.2cqw;transform:translateX(-50%);width:25cqw;height:4.6cqw;background:#0B0A09;border-radius:3cqw}
+.scr .bat{width:7.4cqw;height:3.4cqw;border:1px solid currentColor;border-radius:1cqw;opacity:.8}
+.scr .shd{font-size:7cqw;font-weight:700;letter-spacing:-.02em;padding:6cqw 5cqw 2cqw;line-height:1.1}
+.scr .shd.sm{font-size:5cqw}
+.scr .kick{font-size:3cqw;letter-spacing:.16em;text-transform:uppercase;opacity:.5;padding:6cqw 5cqw 1.6cqw;font-weight:600}
+.scr .srow{display:flex;gap:3cqw;padding:2.4cqw 5cqw;align-items:center}
+.scr .th{width:11cqw;height:11cqw;border-radius:2.4cqw;background:color-mix(in srgb,var(--sacc) 26%,transparent);flex:0 0 auto}
+.scr .tx{display:flex;flex-direction:column;gap:1.6cqw;min-width:0;flex:1}
+.scr .srow b{font-size:4.4cqw;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scr .srow i{font-style:normal;height:2.2cqw;border-radius:1cqw;background:currentColor;opacity:.16;width:72%}
+.scr .hh{font-size:6cqw;font-weight:700;line-height:1.18;padding:2cqw 5cqw 3cqw;letter-spacing:-.02em}
+.scr .hh.sm{font-size:5cqw}
+.scr .img{height:23cqw;margin:0 5cqw;border-radius:2.6cqw;background:color-mix(in srgb,var(--sacc) 30%,transparent)}
+.scr .img.tall{height:44cqw;margin:6cqw 5cqw 3cqw}
+.scr .ln{height:2.2cqw;border-radius:1.1cqw;background:currentColor;opacity:.15;margin:2.2cqw 5cqw}
+.scr .ln.s{width:58%}
+.scr .sgrid{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;padding:1cqw 5cqw}
+.scr .cell{aspect-ratio:1/1.15;border-radius:2.6cqw;background:color-mix(in srgb,var(--sacc) 24%,transparent);display:flex;align-items:flex-end;padding:2.4cqw;font-size:3.2cqw;font-weight:600}
+.scr .pr{font-size:4.6cqw;font-weight:700;padding:1cqw 5cqw 0}
+.scr .btn{margin:4cqw 5cqw;padding:3.2cqw;border-radius:2.6cqw;background:var(--sacc);color:var(--sbg);font-size:3.6cqw;font-weight:600;text-align:center}
+.scr .bub{height:8.6cqw;border-radius:3.2cqw;margin:2.4cqw 5cqw;width:58%;background:color-mix(in srgb,var(--sacc) 26%,transparent)}
+.scr .bub.r{margin-left:auto;width:50%;background:color-mix(in srgb,var(--sacc) 78%,transparent)}
+.scr .bub.w{width:72%}.scr .bub.sm{height:6cqw;width:38%}
+.scr .big{font-size:17cqw;font-weight:700;letter-spacing:-.035em;padding:1cqw 5cqw 0;line-height:1}
+.scr .big em{font-size:5.6cqw;font-style:normal;opacity:.55;margin-left:1.2cqw;letter-spacing:0}
+.scr .bar{height:2.8cqw;border-radius:1.4cqw;background:color-mix(in srgb,var(--sink) 15%,transparent);margin:3.6cqw 5cqw}
+.scr .bar i{display:block;height:100%;border-radius:1.4cqw;background:var(--sacc)}
+.scr .cards2{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;margin:2cqw 5cqw}
+.scr .cards2 span{height:15cqw;border-radius:2.6cqw;background:color-mix(in srgb,var(--sink) 10%,transparent)}
+.scr .arow{display:flex;gap:2.6cqw;align-items:center;padding:2.4cqw 5cqw}
+.scr .dot{width:2.6cqw;height:2.6cqw;border-radius:50%;background:var(--sacc);flex:0 0 auto}
+.scr .wtop{text-align:center;font-size:4.8cqw;font-weight:600;padding-top:9cqw}
+.scr .wtop em{display:block;font-size:2.6cqw;letter-spacing:.2em;opacity:.62;font-style:normal;margin-top:1.4cqw;text-transform:uppercase}
+.scr .wt{text-align:center;font-size:23cqw;font-weight:200;letter-spacing:-.05em;line-height:1.05;margin-top:1cqw}
+.scr .wt sup{font-size:8cqw;vertical-align:super}
+.scr .wd{text-align:center;font-size:4cqw;opacity:.9}
+.scr .whr{display:flex;justify-content:space-between;margin:6cqw 5cqw 0;padding:3cqw 2cqw;border-radius:3cqw;background:rgba(255,255,255,.15)}
+.scr .whr span{display:flex;flex-direction:column;align-items:center;gap:1.4cqw;font-size:3.2cqw;font-weight:600}
+.scr .whr i{font-style:normal;opacity:.7;font-size:2.6cqw;font-weight:500}
+.scr .prow{display:flex;gap:3cqw;align-items:center;margin:3cqw 5cqw;padding:3cqw;border-radius:2.6cqw;background:color-mix(in srgb,var(--sink) 9%,transparent)}
+.scr .pv{width:11cqw;height:11cqw;border-radius:50%;border:1.3cqw solid var(--sacc);flex:0 0 auto}
+.scr .chips{display:flex;gap:2cqw;margin:5cqw 5cqw 0}
+.scr .chips span{height:6cqw;width:17cqw;border-radius:3cqw;background:color-mix(in srgb,var(--sink) 12%,transparent)}
+.card .body{display:flex;flex-direction:column;gap:5px;min-width:0;margin-top:auto}
 .card .nm b{font-size:15px;font-weight:600;letter-spacing:-.015em}
 .card .tl{color:var(--dim);font-size:11.5px;line-height:1.45;min-height:2.9em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}
@@ -132,7 +190,7 @@ h2 em{font-style:normal;color:var(--acc)}
   .cards{display:flex;flex-direction:column;overflow-y:auto}
   .card{display:block;padding:14px;flex:0 0 auto}
   .card .top{display:none}
-  .card .motif{display:none}
+  .card .fan{height:176px;flex:0 0 auto;padding:4px 0 26px;margin-bottom:6px}
   .card .body{display:flex;flex-direction:column;gap:6px;min-width:0}
   .card .nm b{font-size:15.5px}
   .card .tl{font-size:11.5px;min-height:0}
@@ -141,7 +199,7 @@ h2 em{font-style:normal;color:var(--acc)}
   .about{grid-template-columns:1fr;gap:26px}
   .about p{font-size:clamp(17px,4.6vw,22px);max-width:none}
   .rail{display:none}
-  .counter{left:20px;right:auto;bottom:18px;text-align:left}
+  .counter{left:14px;right:auto;bottom:14px;text-align:left;background:var(--bg);padding:5px 9px;border-radius:6px}
   .arrows{right:14px;bottom:16px}
   .contact .mail{font-size:clamp(14px,4.4vw,20px);gap:8px;letter-spacing:-.03em}
   .idblk{flex-direction:column;align-items:flex-start;gap:7px;padding-bottom:11px}
@@ -229,18 +287,86 @@ $('#aboutText').innerHTML = esc(profile.about).replace(/the unglamorous part/, '
 const stack = [...new Set(projects.flatMap(p => p.stack || []))];
 $('#stack').innerHTML = stack.map(s => `<span>${esc(s)}</span>`).join('');
 
-/* one hairline motif per project, drawn in the page's own accent */
-const M = (d) => `<svg viewBox="0 0 120 64" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
-const MOTIFS = {
-  'news-hub': M('<rect x="4" y="4" width="34" height="22" rx="2.5"/><rect x="43" y="4" width="34" height="22" rx="2.5"/><rect x="82" y="4" width="34" height="22" rx="2.5"/><line x1="4" y1="38" x2="116" y2="38"/><line x1="4" y1="48" x2="92" y2="48"/><line x1="4" y1="58" x2="104" y2="58"/>'),
-  'notes':    M('<rect x="34" y="14" width="56" height="42" rx="3"/><path d="M26 20v-6a3 3 0 0 1 3-3h56a3 3 0 0 1 3 3v42"/><line x1="46" y1="28" x2="78" y2="28"/><line x1="46" y1="38" x2="70" y2="38"/>'),
-  'skycast':  M('<circle cx="34" cy="22" r="13"/><line x1="4" y1="46" x2="116" y2="46"/><rect x="4" y="54" width="22" height="6" rx="3"/><rect x="32" y="54" width="34" height="6" rx="3"/><rect x="72" y="54" width="18" height="6" rx="3"/>'),
-  'scholar-chat': M('<rect x="6" y="8" width="58" height="24" rx="12"/><rect x="44" y="34" width="52" height="22" rx="11"/><circle cx="108" cy="18" r="5"/>'),
-  'store':    M('<rect x="6" y="6" width="32" height="28" rx="3"/><rect x="44" y="6" width="32" height="28" rx="3"/><rect x="82" y="6" width="32" height="28" rx="3"/><line x1="6" y1="46" x2="60" y2="46"/><line x1="6" y1="56" x2="42" y2="56"/>'),
-  'smart-safety': M('<path d="M46 6l26 10v16c0 12-10 20-26 26-16-6-26-14-26-26V16z"/><path d="M36 32l8 8 16-16"/>'),
-  'carvooo':  M('<path d="M14 44h92"/><path d="M22 44c0-9 5-13 14-15l7-9h34l7 9c9 2 14 6 14 15"/><circle cx="38" cy="46" r="7"/><circle cx="82" cy="46" r="7"/>')
+/* every project card carries three phones fanned from a common base, each
+   showing a drawn screen of that app. Screens are designed mocks, not captures. */
+const SBAR = `<div class="sbar"><span>9:41</span><span class="bat"></span></div><i class="isl"></i>`;
+const S = {
+  list: (x) => `${SBAR}<div class="shd${(x.t||'').length>9?' sm':''}">${x.t}</div>` +
+    (x.rows||[]).map(r => `<div class="srow"><span class="th"></span><span class="tx"><b>${r[0]}</b><i></i></span></div>`).join(''),
+  article: (x) => `${SBAR}<div class="kick">${x.kk||''}</div><div class="hh">${x.h}</div><div class="img"></div>` +
+    `<div class="ln"></div><div class="ln"></div><div class="ln s"></div>`,
+  grid: (x) => `${SBAR}<div class="shd sm">${x.t}</div><div class="sgrid">` +
+    (x.cells||[]).map(c => `<div class="cell">${c}</div>`).join('') + `</div>`,
+  detail: (x) => `${SBAR}<div class="img tall"></div><div class="hh sm">${x.h}</div>` +
+    `<div class="pr">${x.p||''}</div><div class="btn">${x.b||''}</div>`,
+  chat: (x) => `${SBAR}<div class="shd sm">${x.t}</div><div class="bub l"></div><div class="bub r"></div>` +
+    `<div class="bub l w"></div><div class="bub r sm"></div><div class="bub l"></div>`,
+  dash: (x) => `${SBAR}<div class="kick">${x.kk||''}</div><div class="big">${x.v}<em>${x.u||''}</em></div>` +
+    `<div class="bar"><i style="width:${x.p||62}%"></i></div><div class="cards2"><span></span><span></span></div>`,
+  alerts: (x) => `${SBAR}<div class="shd sm">${x.t}</div>` +
+    (x.rows||[]).map(r => `<div class="arow"><span class="dot"></span><span class="tx"><b>${r[0]}</b><i></i></span></div>`).join(''),
+  weather: (x) => `${SBAR}<div class="wtop">${x.city}<em>${x.app||''}</em></div><div class="wt">${x.t}<sup>&deg;</sup></div>` +
+    `<div class="wd">${x.d||''}</div><div class="whr">` +
+    (x.hours||[]).map(h => `<span><i>${h[0]}</i>${h[1]}</span>`).join('') + `</div>`,
+  pair: (x) => `${SBAR}<div class="shd sm">${x.t}</div><div class="prow"><span class="pv"></span>` +
+    `<span class="tx"><b>${x.a}</b><i></i></span></div><div class="btn">${x.c||''}</div>`,
+  empty: (x) => `${SBAR}<div class="shd sm">${x.t}</div><div class="emp"><span></span><b>${x.h}</b><i></i><div class="btn">${x.b||''}</div></div>`,
+  editor: (x) => `${SBAR}<div class="hh sm">${x.h}</div><div class="ln"></div><div class="ln"></div>` +
+    `<div class="ln s"></div><div class="ln"></div><div class="chips"><span></span><span></span></div>`
 };
-const GENERIC = M('<rect x="8" y="8" width="104" height="48" rx="3"/><line x1="8" y1="24" x2="112" y2="24"/><line x1="40" y1="24" x2="40" y2="56"/>');
+
+const APPS = {
+  'news-hub': {bg:'#F7F3EA', ink:'#151210', acc:'#7A2A22', screens:[
+    {k:'list', t:'Top stories', rows:[['World',''],['Technology',''],['Business',''],['Sport','']]},
+    {k:'article', kk:'World', h:'Talks resume in Cairo'},
+    {k:'grid', t:'Categories', cells:['World','Tech','Sport','Culture']}
+  ]},
+  'notes': {bg:'#FBF8F1', ink:'#151210', acc:'#7A2A22', screens:[
+    {k:'list', t:'All notes', rows:[['Groceries',''],['Ideas',''],['Reading',''],['Work','']]},
+    {k:'editor', h:'Groceries'},
+    {k:'empty', t:'Notes', h:'Nothing here yet', b:'New note'}
+  ]},
+  'skycast': {bg:'#3C74CF', ink:'#FFFFFF', acc:'#F2C744', screens:[
+    {k:'weather', city:'Cairo, Egypt', app:'SkyCast', t:'22', d:'Sunny', hours:[['10','22°'],['11','23°'],['12','24°'],['13','24°'],['14','23°']]},
+    {k:'list', t:'This week', rows:[['Monday',''],['Tuesday',''],['Wednesday',''],['Thursday','']]},
+    {k:'grid', t:'Cities', cells:['Cairo','Alex','Giza','Luxor']}
+  ]},
+  'scholar-chat': {bg:'#F7F4EC', ink:'#151210', acc:'#2F5D50', screens:[
+    {k:'list', t:'Chats', rows:[['Study group',''],['Flutter circle',''],['Math revision',''],['Design team','']]},
+    {k:'chat', t:'Study group'},
+    {k:'detail', h:'Study group', p:'Group chat', b:'Message'}
+  ]},
+  'store': {bg:'#F8F4EA', ink:'#151210', acc:'#8A5A2B', screens:[
+    {k:'grid', t:'New in', cells:['Hoodie','Cap','Tee','Tote']},
+    {k:'detail', h:'Field jacket', p:'EGP 1,450', b:'Add to cart'},
+    {k:'list', t:'Cart', rows:[['Field jacket',''],['Canvas tote','']]}
+  ]},
+  'smart-safety': {bg:'#1E1F22', ink:'#F2EFE8', acc:'#C4692E', screens:[
+    {k:'dash', kk:'Live reading', v:'0.4', u:'ppm', p:38},
+    {k:'alerts', t:'Alerts', rows:[['Gas level high',''],['Device offline',''],['Calibration due','']]},
+    {k:'pair', t:'Devices', a:'Sensor A-12', c:'Pair device'}
+  ]},
+  'carvooo': {bg:'#23262B', ink:'#EFEFEA', acc:'#5B7FA8', screens:[
+    {k:'dash', kk:'Service due in', v:'12', u:'days', p:64},
+    {k:'list', t:'Services', rows:[['Oil change',''],['Brake check',''],['Tyre rotation','']]},
+    {k:'detail', h:'Book a service', p:'Tue, 10:30', b:'Confirm request'}
+  ]}
+};
+
+const LOCK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8.4 10.5V7.4a3.6 3.6 0 0 1 7.2 0v3.1"/></svg>`;
+/* three phones from one base point. A gated project shows empty outlines: its
+   screens stay locked, so the card keeps the same shape without showing them. */
+const fan = (p) => {
+  const a = APPS[p.id];
+  const order = [[1,'l'],[0,'m'],[2,'r']];
+  if (!a || p.namePublic === false) {
+    return order.map(([, pos]) => `<div class="ph ${pos} ghost"><div class="scr ghost-scr">${pos === 'm' ? LOCK : ''}</div></div>`).join('');
+  }
+  return order.map(([i, pos]) => {
+    const sc = a.screens[i] || a.screens[0];
+    return `<div class="ph ${pos}"><div class="scr" style="--sbg:${a.bg};--sink:${a.ink};--sacc:${a.acc}">${S[sc.k](sc)}</div></div>`;
+  }).join('');
+};
 
 /* project cards. The public name is gated by namePublic; nothing here shows
    client screens, so a locked project stays a plain tile. */
@@ -249,7 +375,7 @@ const cards = projects.map((p, k) => {
   const tag = p.kind === 'case-study' ? 'Case study' : 'Repository';
   const href = (p.links && (p.links.repo || p.links.demo)) || '';
   const inner = `<div class="top"><span class="ix">${String(k + 1).padStart(2, '0')}</span><span class="kd">${tag}</span></div>
-    <div class="motif">${MOTIFS[p.id] || GENERIC}</div>
+    <div class="fan">${fan(p)}</div>
     <div class="body"><div class="nm"><b>${esc(name)}</b></div>
     <div class="tl">${esc(p.tagline)}</div>
     <div class="tags">${(p.stack||[]).map(s=>`<span>${esc(s)}</span>`).join('')}</div></div>`;
