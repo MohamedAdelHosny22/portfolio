@@ -69,7 +69,7 @@ h2{font-size:clamp(30px,3.6vw,54px);font-weight:600;letter-spacing:-.045em;line-
 h2 em{font-style:normal;color:var(--acc)}
 /* work */
 .cards{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:416px;align-content:start;gap:14px;padding:0 64px 26px 0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(21,18,16,.22) transparent}
-.card{position:relative;border:1px solid var(--hair);border-radius:12px;padding:15px 15px 13px;display:flex;flex-direction:column;gap:10px;overflow:hidden;
+.card{text-align:left;font:inherit;color:inherit;cursor:pointer;width:100%;position:relative;border:1px solid var(--hair);border-radius:12px;padding:15px 15px 13px;display:flex;flex-direction:column;gap:10px;overflow:hidden;
   background:var(--card);transition:border-color .25s,transform .25s}
 .card:hover{border-color:rgba(122,42,34,.5);transform:translateY(-2px)}
 .card .top{display:flex;align-items:center;justify-content:space-between;font-family:Plex,monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
@@ -190,6 +190,7 @@ h2 em{font-style:normal;color:var(--acc)}
   .cards{display:flex;flex-direction:column;overflow-y:auto}
   .card{display:block;padding:14px;flex:0 0 auto}
   .card .top{display:none}
+  .card .top:has(.badge){display:flex}
   .card .fan{height:176px;flex:0 0 auto;padding:4px 0 26px;margin-bottom:6px}
   .card .body{display:flex;flex-direction:column;gap:6px;min-width:0}
   .card .nm b{font-size:15.5px}
@@ -207,6 +208,41 @@ h2 em{font-style:normal;color:var(--acc)}
   .idblk .nm{font-size:22px}
   .idblk .rl{white-space:normal;font-size:9px;letter-spacing:.14em}
   .cta-card .motif{font-size:26px}
+}
+
+.standfirst{margin:-6px 0 16px;max-width:52ch;font-size:13.5px;line-height:1.5;color:var(--dim)}
+.card .top .badge{font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:transparent;
+  border:1px solid var(--hair);border-radius:999px;padding:3px 8px;white-space:nowrap}
+.fan .scr.shot{padding:0;background:#000}
+.fan .scr.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.card .credit{font-size:10px;line-height:1.35;color:var(--dim);margin-top:2px}
+.card.has-credit .fan{height:236px}
+@media(max-width:760px){.card .fan .badge{top:-2px;font-size:8px;padding:3px 7px}.standfirst{font-size:12.5px}}
+.fan .ph.solo{transform:none;margin:0;height:100%}
+.card:has(.ph.solo) .fan{height:265px;padding:2px 0 10px}
+
+.detail{position:fixed;inset:0;z-index:120;background:var(--bg);overflow:auto;-webkit-overflow-scrolling:touch;animation:dIn .22s ease}
+@keyframes dIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.detail-in{max-width:1080px;margin:0 auto;padding:40px 32px 80px;position:relative}
+.dclose{position:absolute;top:14px;right:20px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:none;border:1px solid var(--hair);border-radius:999px;padding:8px 14px;cursor:pointer;color:var(--ink)}
+.dhead{max-width:62ch}
+.dhead h3{font-size:34px;line-height:1.1;margin:8px 0 10px;letter-spacing:-.02em}
+.dhead p{font-size:14.5px;line-height:1.55;color:var(--dim);margin:0}
+.dshots{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:30px 0 34px;padding:26px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.dshots .ph{height:460px;aspect-ratio:607/1343;flex:0 0 auto;background:#17140F;border-radius:19%/9.2%;box-shadow:0 1px 4px rgba(21,18,16,.18);position:relative}
+.dshots .scr{position:absolute;left:3.74%;right:3.74%;top:1.54%;bottom:1.54%;border-radius:16.5%/7.6%;overflow:hidden;background:#000}
+.dshots .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:top center;background:#000}
+.dbody{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:start}
+.ddesc{font-size:15px;line-height:1.65;max-width:60ch}
+.dside h4{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:0 0 10px}
+.dside .btn{margin-top:18px;display:inline-flex}
+@media(max-width:760px){
+ .detail-in{padding:56px 18px 60px}
+ .dhead h3{font-size:24px}
+ .dshots{flex-direction:column;align-items:center;gap:18px;padding:18px 0}
+ .dshots .ph{width:100%;max-width:330px;height:auto}
+ .dbody{grid-template-columns:1fr;gap:22px}
+ .dclose{top:10px;right:14px}
 }
 </style></head><body>
 <div class="grain"></div><div class="vig"></div>
@@ -237,7 +273,8 @@ h2 em{font-style:normal;color:var(--acc)}
   </section>
   <section class="panel" data-name="Work">
     <div class="wrap">
-      <div class="phead"><div class="kick mono">Selected work</div><h2 id="workH">Shipped, <em>not staged.</em></h2></div>
+      <div class="phead"><div class="kick mono">Selected work</div><h2 id="workH">Built, <em>and drawn.</em></h2></div>
+      <p class="standfirst">Cards marked FIGMA MOCKUP are interface designs exported from Figma, not screenshots of running apps. Every other card is a real repository.</p>
       <div class="cards" id="cards"></div>
     </div>
   </section>
@@ -261,6 +298,17 @@ h2 em{font-style:normal;color:var(--acc)}
     </div>
   </section>
 </main>
+  <div class="detail" id="detail" hidden aria-modal="true" role="dialog" aria-labelledby="dTitle">
+    <div class="detail-in">
+      <button class="dclose mono" id="dClose" aria-label="Close">Close &#215;</button>
+      <div class="dhead"><div class="kick mono" id="dKind"></div><h3 id="dTitle"></h3><p id="dWhat"></p></div>
+      <div class="dshots" id="dShots"></div>
+      <div class="dbody"><div class="ddesc" id="dDesc"></div>
+        <div class="dside"><div><h4 class="mono">Stack</h4><div class="chips" id="dStack"></div></div>
+        <a class="btn pri" id="dCta" target="_blank" rel="noopener"></a></div></div>
+    </div>
+  </div>
+
 <script type="module">
 import site from './content/site.js';
 const {profile, stats, projects} = site;
@@ -360,6 +408,14 @@ const LOCK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 const fan = (p) => {
   const a = APPS[p.id];
   const order = [[1,'l'],[0,'m'],[2,'r']];
+  if (p.screens && p.screens.length) {
+    if (p.screens.length === 1) return `<div class="ph m solo"><div class="scr shot"><img src="${esc(p.screens[0])}" alt=""></div></div>`;
+    if (p.screens.length === 2) return [[0,'l'],[1,'m']].map(([i, pos]) => `<div class="ph ${pos}"><div class="scr shot"><img src="${esc(p.screens[i])}" alt=""></div></div>`).join('');
+    return order.map(([i, pos]) => {
+      const src = p.screens[i] || p.screens[0];
+      return `<div class="ph ${pos}"><div class="scr shot"><img src="${esc(src)}" alt=""></div></div>`;
+    }).join('');
+  }
   if (!a || p.namePublic === false) {
     return order.map(([, pos]) => `<div class="ph ${pos} ghost"><div class="scr ghost-scr">${pos === 'm' ? LOCK : ''}</div></div>`).join('');
   }
@@ -375,12 +431,14 @@ const cards = projects.map((p, k) => {
   const name = p.namePublic === false ? (p.alias || 'Client work') : p.name;
   const tag = p.kind === 'case-study' ? 'Case study' : 'Repository';
   const href = (p.links && (p.links.repo || p.links.demo)) || '';
-  const inner = `<div class="top"><span class="ix">${String(k + 1).padStart(2, '0')}</span><span class="kd">${tag}</span></div>
+  const inner = `<div class="top"><span class="ix">${String(k + 1).padStart(2, '0')}</span>${p.badge ? `<span class="badge mono">${esc(p.badge)}</span>` : `<span class="kd">${tag}</span>`}</div>
     <div class="fan">${fan(p)}</div>
     <div class="body"><div class="nm"><b>${esc(name)}</b></div>
     <div class="tl">${esc(p.tagline)}</div>
-    <div class="tags">${(p.stack||[]).map(s=>`<span>${esc(s)}</span>`).join('')}</div></div>`;
-  return href ? `<a class="card" href="${esc(href)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="card">${inner}</div>`;
+    <div class="tags">${(p.stack||[]).map(s=>`<span>${esc(s)}</span>`).join('')}</div>
+    ${p.credit ? `<div class="credit">${esc(p.credit)}</div>` : ''}</div>`;
+  const cls = "card" + (p.credit ? " has-credit" : "");
+  return `<button type="button" class="${cls}" data-k="${k}" aria-label="Open ${esc(name)}">${inner}</button>`;
 });
 const repoStat = (stats.find(s => /repo/i.test(s.label)) || {}).value || '';
 cards.push(`<a class="card cta-card" href="${esc(profile.github)}" target="_blank" rel="noopener">
@@ -388,6 +446,46 @@ cards.push(`<a class="card cta-card" href="${esc(profile.github)}" target="_blan
   <div class="motif cta-arrow">&#8599;</div>
   <div class="cta-b"><b>${esc(repoStat)} public repos</b><span>Everything else is on GitHub</span></div></a>`);
 $('#cards').innerHTML = cards.join('');
+/* ---- project detail overlay ---- */
+const detail = $('#detail');
+const shotsFor = (p) => (p.screens && p.screens.length ? p.screens : null);
+function shotHTML(p, src) {
+  return `<div class="ph"><div class="scr"><img src="${esc(src)}" alt=""></div></div>`;
+}
+function openDetail(k, fromPop) {
+  const p = projects[k]; if (!p) return;
+  const name = p.namePublic === false ? (p.alias || 'Client work') : p.name;
+  $('#dKind').textContent = p.badge ? p.badge : (p.kind === 'case-study' ? 'Case study' : 'Repository');
+  $('#dTitle').textContent = name;
+  $('#dWhat').textContent = p.tagline || '';
+  const s = shotsFor(p);
+  $('#dShots').innerHTML = s ? s.map(x => shotHTML(p, x)).join('') : '';
+  $('#dDesc').textContent = p.description || '';
+  $('#dStack').innerHTML = (p.stack || []).map(x => `<span>${esc(x)}</span>`).join('');
+  const cta = $('#dCta');
+  const url = (p.links && (p.links.repo || p.links.demo)) || '';
+  if (url) { cta.textContent = p.kind === 'case-study' ? 'View the case study' : 'Open on GitHub'; cta.href = url; cta.style.display = ''; }
+  else { cta.removeAttribute('href'); cta.style.display = 'none'; }
+  detail.hidden = false;
+  document.body.style.overflow = 'hidden';
+  if (!fromPop) history.pushState({ detail: k }, '', '#work/' + p.id);
+  detail.scrollTop = 0;
+}
+function closeDetail(fromPop) {
+  if (detail.hidden) return;
+  detail.hidden = true;
+  document.body.style.overflow = '';
+  if (!fromPop) history.back();
+}
+$('#cards').addEventListener('click', (e) => {
+  const b = e.target.closest('.card[data-k]');
+  if (b) { e.preventDefault(); openDetail(Number(b.dataset.k)); }
+});
+$('#dClose').addEventListener('click', () => closeDetail(false));
+detail.addEventListener('click', (e) => { if (e.target === detail) closeDetail(false); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDetail(false); });
+window.addEventListener('popstate', (e) => { if (e.state && typeof e.state.detail === 'number') openDetail(e.state.detail, true); else closeDetail(true); });
+if (/^#work\//.test(location.hash)) { const pid = location.hash.split('/')[1]; const k = projects.findIndex(p => p.id === pid); if (k >= 0) openDetail(k); }
 
 /* contact */
 $('#loc').innerHTML = 'Independent &middot; Based in ' + esc(profile.location);
@@ -422,6 +520,7 @@ function go(k, instant) {
   $('#prev').disabled = i === 0;
   $('#next').disabled = i === panels.length - 1;
   panels.forEach((p, n) => p.setAttribute('aria-hidden', n === i ? 'false' : 'true'));
+  if (!window.__hashDone && location.hash) { window.__hashDone = 1; const k = names.findIndex(n => n.toLowerCase() === location.hash.slice(1).toLowerCase()); if (k > 0 && k !== i) go(k, true); }
 }
 /* a panel whose list scrolls takes the step first, so the arrows and keys never skip cards */
 function step(dir) {

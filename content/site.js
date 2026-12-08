@@ -73,6 +73,7 @@ const site = {
       stack: ["Flutter", "Dio", "REST"],
       links: { repo: "https://github.com/MohamedAdelHosny22/Flutter-News-Hub" },
       screen: "assets/screens/news.png",
+      screens: ["assets/work/repo-news.jpg"],
       screenZoom: 1.5,
       screenAlign: "top",
       media: "cleared",
@@ -88,6 +89,7 @@ const site = {
       stack: ["Flutter", "BLoC", "Local storage"],
       links: { repo: "https://github.com/MohamedAdelHosny22/Notes-App-Flutter" },
       screen: "assets/screens/notes.png",
+      screens: ["assets/work/repo-notes1.jpg", "assets/work/repo-notes2.jpg", "assets/work/repo-notes3.jpg"],
       media: "cleared",
       kind: "repo"
     },
@@ -101,6 +103,7 @@ const site = {
       stack: ["Flutter", "BLoC", "REST"],
       links: { repo: "https://github.com/MohamedAdelHosny22/skycast-weather-app" },
       screen: "assets/screens/skycast.png",
+      screens: ["assets/work/repo-skycast.jpg"],
       media: "cleared",
       kind: "repo"
     },
@@ -114,6 +117,7 @@ const site = {
       stack: ["Flutter", "Firebase", "Realtime"],
       links: { repo: "https://github.com/MohamedAdelHosny22/Scholar-Chat-Flutter" },
       screen: "assets/screens/chat.png",
+      screens: ["assets/work/repo-scholar1.jpg", "assets/work/repo-scholar2.jpg"],
       media: "cleared",
       kind: "repo"
     },
@@ -127,35 +131,65 @@ const site = {
       stack: ["Flutter", "Dio", "REST"],
       links: { repo: "https://github.com/MohamedAdelHosny22/flutter-store-app" },
       screen: "assets/screens/store.png",
+      screens: ["assets/work/repo-store2.jpg", "assets/work/repo-store1.jpg"],
       media: "cleared",
       kind: "repo"
     },
     {
       id: "smart-safety",
+      statusTone: "dark",
       name: "Smart Safety",
-      namePublic: false,
-      alias: "Field safety app",
       tagline: "Gas detection for field teams: live readings, device pairing, alerts and history.",
       description:
         "A field tool for gas detectors: pair a device, watch readings live, get pushed when a threshold is crossed, and read the history afterwards. Solo build, Firebase backend and push.",
       stack: ["Flutter", "Firebase", "Push"],
       links: {},
-      screen: "",
-      media: "review",
+      screens: ["assets/work/smart-safety-1.jpg", "assets/work/smart-safety-2.jpg", "assets/work/smart-safety-3.jpg"],
+      badge: "FIGMA MOCKUP",
+      media: "mock",
       kind: "case-study"
     },
     {
       id: "carvooo",
+      statusTone: "light",
       name: "CarVooo",
-      namePublic: false,
-      alias: "Automotive client app",
-      tagline: "40% fewer requests on a production automotive app.",
+      tagline: "Image caching cut network requests by 40% on a client automotive app.",
       description:
-        "Client app work: reworked the data layer so the same screens cost 40% fewer API requests, without changing what the user sees.",
+        "Client work on a Flutter automotive app: image caching and a reworked data layer cut network requests by 40%, with no change to what the user sees.",
       stack: ["Flutter", "REST"],
       links: {},
-      screen: "",
-      media: "review",
+      screens: ["assets/work/carvooo-1.jpg", "assets/work/carvooo-2.jpg", "assets/work/carvooo-3.jpg"],
+      badge: "FIGMA MOCKUP",
+      media: "mock",
+      kind: "case-study"
+    },
+    {
+      id: "trusted",
+      statusTone: "dark",
+      name: "Trusted",
+      tagline: "A marketplace for game accounts, traded through verified mediators.",
+      description:
+        "Browse listings, open an account in detail, and complete the trade through a verified mediator. Company work, designed in Figma.",
+      stack: ["Figma"],
+      links: {},
+      screens: ["assets/work/trusted-1.jpg", "assets/work/trusted-2.jpg", "assets/work/trusted-3.jpg"],
+      badge: "FIGMA MOCKUP",
+      media: "mock",
+      kind: "case-study"
+    },
+    {
+      id: "quran",
+      statusTone: "light",
+      name: "Quran App",
+      tagline: "Onboarding, a surah list and a reader with per-ayah playback.",
+      description:
+        "A Quran reading app: sign-in, surah list with Meccan and Medinan notes, and a reader with translation and recitation controls. Designed in Figma, implemented in Flutter.",
+      stack: ["Figma", "Flutter"],
+      links: {},
+      screens: ["assets/work/quran-1.jpg", "assets/work/quran-2.jpg", "assets/work/quran-3.jpg"],
+      badge: "FIGMA MOCKUP \u00b7 DESIGN BY TANVIR AHASSAN",
+      credit: "Designed by Tanvir Ahassan in Figma Community \u00b7 Flutter implementation by Mohamed Adel",
+      media: "mock",
       kind: "case-study"
     }
   ]
